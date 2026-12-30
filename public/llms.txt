@@ -1,0 +1,29 @@
+# INNINGS HQ
+
+> Official website for INNINGS HQ — a cricket tournament management, real-time ball-by-ball scoring, and YouTube Live broadcast overlay platform built in India for local clubs and organizers.
+
+INNINGS HQ is a sole proprietorship legally registered in India under MSME (Udyam) Registration No. `UDYAM-MP-37-0079537` (Proprietor: Jayesh Purohit), based at 75, Sakhawal Nagar, Ratlam, Madhya Pradesh 457001, India.
+
+## Core Capabilities
+
+- **Ball-by-Ball Live Scoring:** High-contrast one-tap scoring for runs, extras, wickets, free hits, retirements, Super Overs, and instant undo with WebSocket live sync.
+- **Tournament Management & Points Table:** Custom leagues and knockouts with private draft mode, owner-only permissions, automatic standings, and accurate Net Run Rate (NRR).
+- **YouTube Live Broadcast:** Direct encrypted RTMPS streaming from mobile with transparent TV-style scoreboard overlays, adaptive bitrate, thermal monitoring, and zero watermarks.
+- **Player Stats & Awards:** Automatic batting, bowling, fielding, MVP rankings, and career statistics.
+- **India-First Sign-In:** Passwordless WhatsApp OTP login for `+91` mobile numbers with zero ads and zero cross-app tracking.
+
+## Key Pages
+
+- [Home](https://inningshq.sbs/): Product overview, interactive live scoreboard preview, app showcase, workflow, and official registered business information.
+- [Privacy Policy & Account Deletion](https://inningshq.sbs/privacy): Full privacy policy, data retention details, and step-by-step in-app and email account deletion instructions.
+- [Contact](https://inningshq.sbs/contact): Direct support email, business phone, registered office address, and account deletion request contact.
+
+## Official Business Contact
+
+- Legal Business Name: INNINGS HQ
+- Business Type: Sole Proprietorship (Proprietor: Jayesh Purohit)
+- Udyam Registration No.: UDYAM-MP-37-0079537
+- Address: 75, Sakhawal Nagar, Ratlam, Madhya Pradesh 457001, India
+- Phone: +91 7354360460
+- Email: Jayesh.purohit.yt@gmail.com
+- Website: https://inningshq.sbs

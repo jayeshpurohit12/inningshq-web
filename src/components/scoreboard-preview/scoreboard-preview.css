@@ -1,0 +1,310 @@
+.scoreboard {
+  background: var(--color-indigo-deep);
+  color: #ffffff;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: var(--shadow-board);
+  overflow: hidden;
+}
+
+.scoreboard__chrome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.scoreboard__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.scoreboard__live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-lime);
+  flex-shrink: 0;
+}
+
+.scoreboard__tournament {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.92);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.scoreboard__tabs {
+  display: inline-flex;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 3px;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.scoreboard__tab {
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.72);
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.scoreboard__tab.is-active {
+  background: var(--color-lime);
+  color: var(--color-indigo-deep);
+}
+
+.scoreboard__body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.scoreboard__stage {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.scoreboard__team {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.scoreboard__team.is-batting {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(212, 255, 63, 0.28);
+}
+
+.scoreboard__team-info {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.scoreboard__badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.14);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.scoreboard__badge.is-lime {
+  background: var(--color-lime);
+  color: var(--color-indigo-deep);
+}
+
+.scoreboard__team-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14.5px;
+  color: #ffffff;
+}
+
+.scoreboard__team-sub {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.58);
+}
+
+.scoreboard__team-sub.is-accent {
+  color: var(--color-lime);
+  font-weight: 500;
+}
+
+.scoreboard__score-col {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.scoreboard__score {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 19px;
+  line-height: 1.1;
+}
+
+.scoreboard__score.is-large {
+  font-size: 23px;
+  color: var(--color-lime);
+}
+
+.scoreboard__overs {
+  font-size: 11.5px;
+  color: rgba(255, 255, 255, 0.58);
+}
+
+.scoreboard__strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.scoreboard__rates {
+  display: flex;
+  gap: 14px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.scoreboard__rates strong {
+  color: #ffffff;
+}
+
+.scoreboard__balls {
+  display: flex;
+  gap: 5px;
+}
+
+.ball {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 11.5px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.ball.is-boundary {
+  background: #2563eb;
+}
+
+.ball.is-six {
+  background: var(--color-lime);
+  color: var(--color-indigo-deep);
+}
+
+.ball.is-wicket {
+  background: #e11d48;
+}
+
+.ball.is-dot {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.scoreboard__players {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 12.5px;
+}
+
+.scoreboard__label {
+  display: block;
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.48);
+  margin-bottom: 4px;
+}
+
+.scoreboard__bowler {
+  text-align: right;
+}
+
+.scoreboard__muted {
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.standings-wrap {
+  overflow-x: auto;
+}
+
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.standings-table th {
+  text-align: right;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 0.52);
+  padding: 6px 8px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.standings-table th:first-child,
+.standings-table td:first-child {
+  text-align: left;
+  padding-left: 0;
+}
+
+.standings-table td {
+  text-align: right;
+  padding: 10px 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.standings-table tr.is-qual td:first-child {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.standings-team {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+
+.qual-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  background: var(--color-lime);
+  color: var(--color-indigo-deep);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.standings-pts {
+  color: var(--color-lime);
+  font-weight: 700;
+}
+
+.scoreboard__footnote {
+  font-size: 11.5px;
+  color: rgba(255, 255, 255, 0.5);
+  padding-top: 2px;
+}

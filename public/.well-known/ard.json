@@ -1,0 +1,17 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:inningshq.sbs:site:overview",
+      "displayName": "INNINGS HQ Site & Business Guide",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://inningshq.sbs/llms.txt",
+      "description": "Concise markdown summary of INNINGS HQ, including cricket live scoring and YouTube Live broadcast features, privacy/account deletion instructions, and official Indian MSME (Udyam) business registration details.",
+      "representativeQueries": [
+        "What is INNINGS HQ and what features does it offer?",
+        "How do I delete my INNINGS HQ account and personal data?",
+        "How can I contact INNINGS HQ in Ratlam, India?"
+      ]
+    }
+  ]
+}

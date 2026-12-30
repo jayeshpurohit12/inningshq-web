@@ -1,0 +1,35 @@
+.not-found {
+  padding-block: clamp(72px, 12vw, 140px);
+}
+
+.not-found__inner {
+  max-width: 520px;
+  text-align: center;
+}
+
+.not-found__code {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--color-indigo-mid);
+  margin-bottom: 10px;
+}
+
+.not-found h1 {
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 800;
+}
+
+.not-found p {
+  margin-top: 12px;
+  color: var(--color-text-secondary);
+}
+
+.not-found__actions {
+  margin-top: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}

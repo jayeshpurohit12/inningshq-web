@@ -1,0 +1,55 @@
+:root {
+  /* Brand palette aligned with the INNINGS HQ mobile app */
+  --color-indigo: #1b1142;
+  --color-indigo-deep: #120a2f;
+  --color-indigo-mid: #281b5e;
+  --color-indigo-tint: #ece9f8;
+
+  --color-lime: #d4ff3f;
+  --color-lime-dark: #a8d414;
+  --color-lime-soft: #f0ffd1;
+
+  /* Neutrals */
+  --color-bg: #f5f6fa;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f0f2f7;
+  --color-border: #e3e6ef;
+  --color-border-strong: #cdd2e0;
+
+  /* Text */
+  --color-text: #141126;
+  --color-text-secondary: #4a4f66;
+  --color-text-muted: #595f75;
+  --color-text-inverse: #ffffff;
+  --color-text-on-dark-muted: rgba(255, 255, 255, 0.76);
+
+  /* Semantic */
+  --color-live: #d92d20;
+  --color-live-soft: #fef3f2;
+  --color-danger: #c81e3f;
+  --color-danger-soft: #ffe6ec;
+  --color-danger-border: #f8b4c4;
+  --color-success: #15803d;
+  --color-success-soft: #dcfce7;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 999px;
+
+  /* Elevation (restrained, editorial) */
+  --shadow-sm: 0 1px 2px rgba(20, 17, 38, 0.05);
+  --shadow-md: 0 8px 24px rgba(20, 17, 38, 0.07);
+  --shadow-board: 0 20px 44px rgba(18, 10, 47, 0.16);
+
+  /* Layout */
+  --container-max: 1120px;
+  --gutter: clamp(18px, 4vw, 32px);
+  --header-height: 68px;
+}

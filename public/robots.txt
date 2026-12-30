@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inningshq.sbs/sitemap.xml
+Agentmap: https://inningshq.sbs/.well-known/ard.json
