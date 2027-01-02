@@ -174,14 +174,14 @@ export const TICKER_ITEMS = [
   'T20 · T10 · Box Cricket',
   'Super Over Support',
   'Transparent Stream Overlays',
-  'WhatsApp OTP Login (+91)',
+  'SMS OTP Login (+91)',
   'Zero Ads · Zero Tracking',
 ] as const;
 
 export const WORKFLOW_STEPS = [
   {
     step: '1',
-    title: 'Sign in with WhatsApp OTP',
+    title: 'Sign in with SMS OTP',
     detail: 'Quick passwordless login for Indian (+91) mobile numbers — viewers join immediately, organizers toggle Creator access on sign-in.',
   },
   {

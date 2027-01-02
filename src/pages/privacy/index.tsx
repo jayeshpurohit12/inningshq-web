@@ -214,7 +214,7 @@ export default function PrivacyPage() {
             </h2>
             <ul>
               <li>
-                To verify your identity with single-use WhatsApp OTP codes and keep your
+                To verify your identity with single-use SMS OTP codes and keep your
                 session signed in securely.
               </li>
               <li>
@@ -286,8 +286,9 @@ export default function PrivacyPage() {
                 page.
               </li>
               <li>
-                <strong>Meta WhatsApp Cloud API:</strong> Receives your mobile number and a
-                one-time verification code solely to deliver your login OTP over WhatsApp.
+                <strong>StartMessaging (SMS OTP delivery):</strong> Receives your Indian
+                (+91) mobile number and a one-time verification code solely to deliver your
+                login OTP via SMS.
               </li>
               <li>
                 <strong>Google / YouTube:</strong> Used for live video broadcasting and
